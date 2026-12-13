@@ -1,0 +1,298 @@
+6.9s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+6.9s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+6.9s 3 0.00s - to python to disable frozen modules.
+6.9s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+7.5s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.5s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.5s 7 0.00s - to python to disable frozen modules.
+7.5s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.8s 9 GPUs found: 2
+8.8s 10 GPU 0: Tesla T4 (UUID: GPU-7b23bf5d-ef64-a4b0-5ad1-3877e41cf9a6)
+8.8s 11 GPU 1: Tesla T4 (UUID: GPU-c5ac1623-c878-3850-c705-554e1217f67a)
+11.5s 12 Project source folder: /kaggle/input/datasets/kushaghrasharma/letter-kush/LETTER_Kush
+16.5s 13 Copied dataset files from: /kaggle/input/datasets/kushaghrasharma/letter-kush/LETTER_Kush/data/Instruments
+16.5s 14 Dataset Instruments: 24772 users, 9922 items
+22.7s 15 k_means_constrained available: True
+22.7s 16 Setup finished.
+46.4s 17 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+46.4s 18 
+46.4s 19 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+234.9s 20 Item text embeddings: shape (9922, 768), source = sentence-transformers/all-mpnet-base-v2, 212s
+236.9s 21 /tmp/ipykernel_23/3286057964.py:131: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+236.9s 22 Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+236.9s 23 tot += float(loss)
+236.9s 24 
+236.9s 25 /tmp/ipykernel_23/3286057964.py:131: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+236.9s 26 Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+236.9s 27 tot += float(loss)
+237.9s 28 SASRec epoch   1  loss    849.07  valid hit@10 0.0648
+239.0s 29 SASRec epoch   2  loss    806.21  valid hit@10 0.0672
+240.1s 30 SASRec epoch   3  loss    801.13  valid hit@10 0.0734
+241.3s 31 SASRec epoch   4  loss    793.68  valid hit@10 0.0804
+242.4s 32 SASRec epoch   5  loss    786.32  valid hit@10 0.0869
+243.5s 33 SASRec epoch   6  loss    777.85  valid hit@10 0.0919
+244.6s 34 SASRec epoch   7  loss    768.46  valid hit@10 0.0967
+245.8s 35 SASRec epoch   8  loss    760.21  valid hit@10 0.1006
+246.9s 36 SASRec epoch   9  loss    752.50  valid hit@10 0.1039
+248.0s 37 SASRec epoch  10  loss    744.72  valid hit@10 0.1067
+249.1s 38 SASRec epoch  11  loss    736.75  valid hit@10 0.1111
+250.3s 39 SASRec epoch  12  loss    728.94  valid hit@10 0.1145
+251.4s 40 SASRec epoch  13  loss    721.16  valid hit@10 0.1165
+252.5s 41 SASRec epoch  14  loss    713.70  valid hit@10 0.1189
+253.7s 42 SASRec epoch  15  loss    706.56  valid hit@10 0.1199
+254.8s 43 SASRec epoch  16  loss    699.84  valid hit@10 0.1220
+256.0s 44 SASRec epoch  17  loss    693.56  valid hit@10 0.1233
+257.2s 45 SASRec epoch  18  loss    687.92  valid hit@10 0.1241
+258.3s 46 SASRec epoch  19  loss    682.55  valid hit@10 0.1232
+259.5s 47 SASRec epoch  20  loss    677.80  valid hit@10 0.1232
+260.7s 48 SASRec epoch  21  loss    673.43  valid hit@10 0.1251
+261.8s 49 SASRec epoch  22  loss    669.70  valid hit@10 0.1248
+262.9s 50 SASRec epoch  23  loss    666.05  valid hit@10 0.1246
+264.1s 51 SASRec epoch  24  loss    663.12  valid hit@10 0.1243
+265.2s 52 SASRec epoch  25  loss    660.06  valid hit@10 0.1254
+266.3s 53 SASRec epoch  26  loss    657.69  valid hit@10 0.1258
+267.4s 54 SASRec epoch  27  loss    654.87  valid hit@10 0.1249
+268.5s 55 SASRec epoch  28  loss    652.35  valid hit@10 0.1253
+269.6s 56 SASRec epoch  29  loss    650.66  valid hit@10 0.1243
+270.8s 57 SASRec epoch  30  loss    648.98  valid hit@10 0.1259
+271.9s 58 SASRec epoch  31  loss    647.13  valid hit@10 0.1254
+273.1s 59 SASRec epoch  32  loss    645.70  valid hit@10 0.1243
+274.2s 60 SASRec epoch  33  loss    644.08  valid hit@10 0.1247
+275.3s 61 SASRec epoch  34  loss    642.83  valid hit@10 0.1232
+276.4s 62 SASRec epoch  35  loss    641.53  valid hit@10 0.1243
+277.6s 63 SASRec epoch  36  loss    640.69  valid hit@10 0.1244
+278.7s 64 SASRec epoch  37  loss    639.35  valid hit@10 0.1259
+279.9s 65 SASRec epoch  38  loss    638.41  valid hit@10 0.1261
+281.0s 66 SASRec epoch  39  loss    637.09  valid hit@10 0.1257
+282.1s 67 SASRec epoch  40  loss    636.74  valid hit@10 0.1241
+283.3s 68 SASRec epoch  41  loss    635.21  valid hit@10 0.1254
+284.4s 69 SASRec epoch  42  loss    635.21  valid hit@10 0.1251
+285.5s 70 SASRec epoch  43  loss    634.36  valid hit@10 0.1254
+286.6s 71 SASRec epoch  44  loss    633.23  valid hit@10 0.1242
+287.8s 72 SASRec epoch  45  loss    633.09  valid hit@10 0.1262
+288.9s 73 SASRec epoch  46  loss    632.44  valid hit@10 0.1249
+290.1s 74 SASRec epoch  47  loss    631.31  valid hit@10 0.1259
+291.2s 75 SASRec epoch  48  loss    630.92  valid hit@10 0.1254
+292.4s 76 SASRec epoch  49  loss    630.42  valid hit@10 0.1255
+293.5s 77 SASRec epoch  50  loss    630.01  valid hit@10 0.1247
+293.9s 78 SASRec (32-d) finished in 60s
+293.9s 79 SASRec TEST results: {'hit@1': 0.017, 'hit@5': 0.0801, 'hit@10': 0.1037, 'ndcg@5': 0.0506, 'ndcg@10': 0.0583}
+294.0s 80 [patch] wrote pure-Python k_means_constrained shim (bypasses buggy C package)
+294.0s 81 [patch] vq.py: added .copy() to constrained_km numpy conversion
+294.0s 82 [patch] main.py: added .copy() to cf_emb numpy conversion
+294.0s 83 [patch] trainer.py: added .copy() to embedding extraction numpy conversion
+294.0s 84 
+294.0s 85 === tokenizer 'letter'  alpha=0.02  beta=0.0001  epochs=3000 ===
+294.2s 86 /tmp/ipykernel_23/3114967379.py:202: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+294.2s 87 cf = torch.load(CF_PATH).squeeze().detach().cpu().float().numpy()
+294.2s 88 
+294.2s 89 /tmp/ipykernel_23/3114967379.py:202: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+294.2s 90 cf = torch.load(CF_PATH).squeeze().detach().cpu().float().numpy()
+314.0s 91 [   0.3 min] [1;35mInitialization of vq[0m:   0%|                                                   | 0/1 [00:00<?, ?it/s][0m
+434.1s 92 [   2.3 min] [1;35mTrain 212[0m:   0%|                                                             | 0/10 [00:00<?, ?it/s][0m
+554.0s 93 [   4.3 min] [1;35mTrain 509[0m:   0%|                                                             | 0/10 [00:00<?, ?it/s][0m
+674.0s 94 [   6.3 min] [1;35mTrain 807[0m:  50%|██████████████████████████▌                          | 5/10 [00:00<00:00, 23.40it/s][0m
+794.0s 95 [   8.3 min] [1;35mTrain 1105[0m:  50%|██████████████████████████                          | 5/10 [00:00<00:00, 23.89it/s][0m
+914.0s 96 [  10.3 min] [1;35mTrain 1405[0m:   0%|                                                            | 0/10 [00:00<?, ?it/s][0m
+1034.0s 97 [  12.3 min] [1;35mTrain 1702[0m:  90%|██████████████████████████████████████████████▊     | 9/10 [00:00<00:00, 28.69it/s][0m
+1154.0s 98 [  14.3 min] [1;35mEvaluate   [0m: 100%|██████████████████████████████████████████████████| 10/10 [00:00<00:00, 44.58it/s][0m
+1274.0s 99 [  16.3 min] [1;35mTrain 2299[0m:   0%|                                                            | 0/10 [00:00<?, ?it/s][0m
+1394.0s 100 [  18.3 min] [1;35mTrain 2596[0m:  10%|█████▏                                              | 1/10 [00:00<00:00,  9.19it/s][0m
+1514.0s 101 [  20.3 min] [1;35mTrain 2893[0m:  10%|█████▏                                              | 1/10 [00:00<00:01,  8.67it/s][0m
+1560.3s 102 [letter] tokenizer trained in 21.1 min (rc=0, timed_out=False)
+1574.2s 103 [letter] collision rate 0.0018; level-1 codes used 145/256
+1574.2s 104 
+1574.2s 105 === tokenizer 'plain'  alpha=0.0  beta=0.0  epochs=3000 ===
+1594.3s 106 [   0.3 min] [1;35mInitialization of vq[0m:   0%|                                                   | 0/1 [00:00<?, ?it/s][0m
+1714.3s 107 [   2.3 min] [1;35mTrain 201[0m:  10%|█████▎                                               | 1/10 [00:00<00:01,  7.14it/s][0m
+1834.3s 108 [   4.3 min] [1;35mTrain 482[0m:  50%|██████████████████████████▌                          | 5/10 [00:00<00:00, 23.47it/s][0m
+1954.3s 109 [   6.3 min] [1;35mTrain 775[0m:  10%|█████▎                                               | 1/10 [00:00<00:00,  9.24it/s][0m
+2074.3s 110 [   8.3 min] [1;35mTrain 1067[0m:  90%|██████████████████████████████████████████████▊     | 9/10 [00:00<00:00, 28.05it/s][0m
+2194.3s 111 [  10.3 min] [1;35mTrain 1363[0m:   0%|                                                            | 0/10 [00:00<?, ?it/s][0m
+2314.3s 112 [  12.3 min] [1;35mTrain 1658[0m:   0%|                                                            | 0/10 [00:00<?, ?it/s][0m
+2434.3s 113 [  14.3 min] [1;35mTrain 1955[0m:  50%|██████████████████████████                          | 5/10 [00:00<00:00, 24.08it/s][0m
+2554.3s 114 [  16.3 min] [1;35mTrain 2250[0m:   0%|                                                            | 0/10 [00:00<?, ?it/s][0m
+2674.3s 115 [  18.3 min] [1;35mTrain 2544[0m:  50%|██████████████████████████                          | 5/10 [00:00<00:00, 23.23it/s][0m
+2794.3s 116 [  20.3 min] [1;35mTrain 2842[0m:  50%|██████████████████████████                          | 5/10 [00:00<00:00, 24.18it/s][0m
+2859.2s 117 [plain] tokenizer trained in 21.4 min (rc=0, timed_out=False)
+2873.6s 118 [plain] collision rate 0.0018; level-1 codes used 95/256
+2873.6s 119 
+2873.6s 120 Tokenizer statistics (compare these in your report):
+2873.6s 121 letter    collision 0.0018 | codes used L1:145, L2:256, L3:256, L4:256 | CF-neighbour code overlap 0.0612
+2873.6s 122 plain     collision 0.0018 | codes used L1:95, L2:256, L3:256, L4:256 | CF-neighbour code overlap 0.0525
+2873.8s 123 Saved: /kaggle/working/export/prep_bundle.zip (1.4 MB)
+2873.8s 124 Index files: ['Instruments.index_letter.json', 'Instruments.index_plain.json']
+2873.8s 125 Total time: 48 min
+2873.8s 126 
+2873.8s 127 PREP DONE. Download export/prep_bundle.zip from the Output tab (see the instructions).
+2873.8s 128 skipped (STAGE is not 'train')
+2873.8s 129 skipped (STAGE is not 'train')
+2873.8s 130 skipped (STAGE is not 'train')
+2908.0s 131 transformers / accelerate: WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+2908.0s 132 I0000 00:00:1796953705.607063   60368 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2908.0s 133 4.38.2 0.26.1
+2908.0s 134 
+2908.0s 135 ######## plain_tau1.0: 612 min left in budget, training limit 450 min ########
+2908.0s 136 {
+2908.0s 137 "dataset": "Instruments",
+2908.0s 138 "experiment": "plain_tau1.0",
+2908.0s 139 "variant": "plain",
+2908.0s 140 "tau": 1.0,
+2908.0s 141 "index_file": ".index_plain.json",
+2908.0s 142 "seed": 42,
+2908.0s 143 "epochs_requested": 200,
+2908.0s 144 "n_gpu_used": 2,
+2908.0s 145 "per_device_batch": 256,
+2908.0s 146 "gradient_accumulation": 2,
+2908.0s 147 "effective_batch": 1024,
+2908.0s 148 "smoke": false,
+2908.0s 149 "out": "/kaggle/working/runs/Instruments_plain_tau1.0",
+2908.0s 150 "resume": null
+2908.0s 151 }
+2908.0s 152 Command: python -u finetune.py --output_dir /kaggle/working/runs/Instruments_plain_tau1.0 --dataset Instruments --index_file .index_plain.json --per_device_batch_size 256 --gradient_accumulation_steps 2 --learning_rate 5e-4 --epochs 200 --temperature 1.0 --seed 42
+2928.0s 153 [   0.3 min] 0%|          | 10/25800 [00:07<4:30:16,  1.59it/s]
+3528.0s 154 [  10.3 min] 10%|█         | 5/49 [00:00<00:07,  5.80it/s][A
+4128.0s 155 [  20.3 min] 7%|▋         | 1786/25800 [20:08<4:01:41,  1.66it/s]
+4728.1s 156 [  30.3 min] 10%|█         | 2666/25800 [30:07<3:57:23,  1.62it/s]
+5328.1s 157 [  40.3 min] 14%|█▍        | 3552/25800 [40:08<3:44:10,  1.65it/s]
+5928.1s 158 [  50.3 min] 17%|█▋        | 4439/25800 [50:08<3:34:58,  1.66it/s]
+6528.1s 159 [  60.3 min] 21%|██        | 5328/25800 [1:00:08<3:26:55,  1.65it/s]
+7128.1s 160 [  70.3 min] 24%|██▍       | 6218/25800 [1:10:08<3:17:47,  1.65it/s]
+7728.1s 161 [  80.3 min] 28%|██▊       | 7108/25800 [1:20:08<3:20:58,  1.55it/s]
+8328.1s 162 [  90.3 min] [A
+8928.1s 163 [ 100.3 min] 16%|█▋        | 8/49 [00:01<00:07,  5.45it/s][A
+9528.1s 164 [ 110.3 min] 38%|███▊      | 9796/25800 [1:50:07<2:40:56,  1.66it/s]
+10128.1s 165 [ 120.3 min] 41%|████▏     | 10682/25800 [2:00:08<2:32:56,  1.65it/s]
+10728.1s 166 [ 130.3 min] 45%|████▍     | 11571/25800 [2:10:08<2:23:50,  1.65it/s]
+10849.5s 167 Training step ended: status=complete, 132.4 min, checkpoints: ['checkpoint-9159', 'checkpoint-11739']
+10849.5s 168 Testing checkpoint: /kaggle/working/runs/Instruments_plain_tau1.0/checkpoint-9159 | best validation loss: 1.6155444383621216
+10869.3s 169 [   0.3 min] 1%|          | 6/775 [00:12<20:28,  1.60s/it]
+11169.3s 170 [   5.3 min] 30%|██▉       | 231/775 [05:12<12:03,  1.33s/it]
+11469.3s 171 [  10.3 min] 59%|█████▊    | 455/775 [10:11<07:07,  1.34s/it]
+11769.3s 172 [  15.3 min] 87%|████████▋ | 677/775 [15:12<02:10,  1.34s/it]
+11900.3s 173 
+11900.3s 174 ================ RESULT: Instruments_plain_tau1.0 ================
+11900.3s 175 status: complete | epochs trained: 91.0 | train minutes: 132.4
+11900.3s 176 effective batch: 1024 | tau: 1.0 | index: .index_plain.json
+11900.3s 177 hit@1    0.0606
+11900.3s 178 hit@5    0.0880
+11900.3s 179 hit@10   0.1069
+11900.3s 180 ndcg@5   0.0744
+11900.3s 181 ndcg@10  0.0805
+11900.3s 182 Saved: /kaggle/working/export/pack_Instruments_plain_tau1.0.zip
+11900.3s 183 
+11900.3s 184 ######## letter_tau1.0: 462 min left in budget, training limit 427 min ########
+11900.3s 185 {
+11900.3s 186 "dataset": "Instruments",
+11900.3s 187 "experiment": "letter_tau1.0",
+11900.3s 188 "variant": "letter",
+11900.3s 189 "tau": 1.0,
+11900.3s 190 "index_file": ".index_letter.json",
+11900.3s 191 "seed": 42,
+11900.3s 192 "epochs_requested": 200,
+11900.3s 193 "n_gpu_used": 2,
+11900.3s 194 "per_device_batch": 256,
+11900.3s 195 "gradient_accumulation": 2,
+11900.3s 196 "effective_batch": 1024,
+11900.3s 197 "smoke": false,
+11900.3s 198 "out": "/kaggle/working/runs/Instruments_letter_tau1.0",
+11900.3s 199 "resume": null
+11900.3s 200 }
+11900.3s 201 Command: python -u finetune.py --output_dir /kaggle/working/runs/Instruments_letter_tau1.0 --dataset Instruments --index_file .index_letter.json --per_device_batch_size 256 --gradient_accumulation_steps 2 --learning_rate 5e-4 --epochs 200 --temperature 1.0 --seed 42
+11920.3s 202 [   0.3 min] 0%|          | 12/25800 [00:08<4:26:50,  1.61it/s]
+12520.3s 203 [  10.3 min] 18%|█▊        | 9/49 [00:01<00:07,  5.14it/s][A
+13120.4s 204 [  20.3 min] 7%|▋         | 1780/25800 [20:08<4:04:47,  1.64it/s]
+13720.4s 205 [  30.3 min] 10%|█         | 2655/25800 [30:08<3:55:54,  1.64it/s]
+14320.4s 206 [  40.3 min] 14%|█▎        | 3531/25800 [40:08<3:49:57,  1.61it/s]
+14920.4s 207 [  50.3 min] 17%|█▋        | 4407/25800 [50:08<3:38:06,  1.63it/s]
+15520.4s 208 [  60.3 min] 92%|█████████▏| 45/49 [00:07<00:00,  6.54it/s][A
+16120.4s 209 [  70.3 min] 24%|██▍       | 6182/25800 [1:10:08<3:18:40,  1.65it/s]
+16720.4s 210 [  80.3 min] 27%|██▋       | 7048/25800 [1:20:08<3:13:39,  1.61it/s]
+17320.4s 211 [  90.3 min] 31%|███       | 7920/25800 [1:30:08<3:01:42,  1.64it/s]
+17920.4s 212 [ 100.3 min] 34%|███▍      | 8788/25800 [1:40:08<2:55:08,  1.62it/s]
+18520.4s 213 [ 110.3 min] 33%|███▎      | 16/49 [00:02<00:06,  5.24it/s][A
+19120.4s 214 [ 120.3 min] 41%|████      | 10552/25800 [2:00:08<2:41:05,  1.58it/s]
+19720.4s 215 [ 130.3 min] 44%|████▍     | 11422/25800 [2:10:08<2:26:15,  1.64it/s]
+20296.9s 216 Training step ended: status=complete, 139.9 min, checkpoints: ['checkpoint-9675', 'checkpoint-12255']
+20296.9s 217 Testing checkpoint: /kaggle/working/runs/Instruments_letter_tau1.0/checkpoint-9675 | best validation loss: 1.6082181930541992
+20316.7s 218 [   0.3 min] 1%|          | 6/775 [00:13<21:05,  1.65s/it]
+20616.7s 219 [   5.3 min] 28%|██▊       | 218/775 [05:12<13:45,  1.48s/it]
+20916.7s 220 [  10.3 min] 55%|█████▌    | 427/775 [10:13<08:13,  1.42s/it]
+21216.7s 221 [  15.3 min] 83%|████████▎ | 640/775 [15:12<03:07,  1.39s/it]
+21404.8s 222 
+21404.8s 223 ================ RESULT: Instruments_letter_tau1.0 ================
+21404.8s 224 status: complete | epochs trained: 95.0 | train minutes: 139.9
+21404.8s 225 effective batch: 1024 | tau: 1.0 | index: .index_letter.json
+21404.8s 226 hit@1    0.0614
+21404.8s 227 hit@5    0.0869
+21404.8s 228 hit@10   0.1091
+21404.8s 229 ndcg@5   0.0744
+21404.8s 230 ndcg@10  0.0815
+21404.8s 231 Saved: /kaggle/working/export/pack_Instruments_letter_tau1.0.zip
+21404.8s 232 
+21404.8s 233 ######## letter_tau0.7: 303 min left in budget, training limit 268 min ########
+21404.8s 234 {
+21404.8s 235 "dataset": "Instruments",
+21404.8s 236 "experiment": "letter_tau0.7",
+21404.8s 237 "variant": "letter",
+21404.8s 238 "tau": 0.7,
+21404.8s 239 "index_file": ".index_letter.json",
+21404.8s 240 "seed": 42,
+21404.8s 241 "epochs_requested": 200,
+21404.8s 242 "n_gpu_used": 2,
+21404.8s 243 "per_device_batch": 256,
+21404.8s 244 "gradient_accumulation": 2,
+21404.8s 245 "effective_batch": 1024,
+21404.8s 246 "smoke": false,
+21404.8s 247 "out": "/kaggle/working/runs/Instruments_letter_tau0.7",
+21404.8s 248 "resume": null
+21404.8s 249 }
+21404.8s 250 Command: python -u finetune.py --output_dir /kaggle/working/runs/Instruments_letter_tau0.7 --dataset Instruments --index_file .index_letter.json --per_device_batch_size 256 --gradient_accumulation_steps 2 --learning_rate 5e-4 --epochs 200 --temperature 0.7 --seed 42
+21424.8s 251 [   0.3 min] 0%|          | 11/25800 [00:08<4:35:05,  1.56it/s]
+22024.9s 252 [  10.3 min] 3%|▎         | 886/25800 [10:08<4:20:05,  1.60it/s]
+22624.9s 253 [  20.3 min] 7%|▋         | 1715/25800 [20:08<4:19:45,  1.55it/s]
+23224.9s 254 [  30.3 min] 10%|▉         | 2566/25800 [30:08<4:04:38,  1.58it/s]
+23824.9s 255 [  40.3 min] 13%|█▎        | 3403/25800 [40:08<3:59:14,  1.56it/s]
+24424.9s 256 [  50.3 min] 10%|█         | 5/49 [00:00<00:08,  5.19it/s][A
+25024.9s 257 [  60.3 min] 20%|█▉        | 5095/25800 [1:00:08<3:40:15,  1.57it/s]
+25624.9s 258 [  70.3 min] 82%|████████▏ | 40/49 [00:07<00:01,  5.60it/s][A
+26224.9s 259 [  80.3 min] 26%|██▋       | 6782/25800 [1:20:08<3:23:35,  1.56it/s]
+26824.9s 260 [  90.3 min] 30%|██▉       | 7625/25800 [1:30:08<3:15:58,  1.55it/s]
+27424.9s 261 [ 100.3 min] 33%|███▎      | 8502/25800 [1:40:08<2:59:01,  1.61it/s]
+28024.9s 262 [ 110.3 min] 36%|███▋      | 9353/25800 [1:50:08<2:52:23,  1.59it/s]
+28624.9s 263 [ 120.3 min] 40%|███▉      | 10218/25800 [2:00:08<2:41:01,  1.61it/s]
+29224.9s 264 [ 130.3 min] 43%|████▎     | 11092/25800 [2:10:08<2:31:15,  1.62it/s]
+29824.9s 265 [ 140.3 min] 46%|████▋     | 11960/25800 [2:20:08<2:21:16,  1.63it/s]
+30034.5s 266 Training step ended: status=complete, 143.8 min, checkpoints: ['checkpoint-9675', 'checkpoint-12255']
+30034.5s 267 Testing checkpoint: /kaggle/working/runs/Instruments_letter_tau0.7/checkpoint-9675 | best validation loss: 1.6078404188156128
+30054.3s 268 [   0.3 min] 1%|          | 6/775 [00:13<21:14,  1.66s/it]
+30354.3s 269 [   5.3 min] 29%|██▊       | 221/775 [05:12<12:37,  1.37s/it]
+30654.3s 270 [  10.3 min] 56%|█████▌    | 433/775 [10:12<08:06,  1.42s/it]
+30954.3s 271 [  15.3 min] 83%|████████▎ | 642/775 [15:13<03:08,  1.42s/it]
+31141.4s 272 
+31141.4s 273 ================ RESULT: Instruments_letter_tau0.7 ================
+31141.4s 274 status: complete | epochs trained: 95.0 | train minutes: 143.8
+31141.4s 275 effective batch: 1024 | tau: 0.7 | index: .index_letter.json
+31141.4s 276 hit@1    0.0607
+31141.4s 277 hit@5    0.0880
+31141.4s 278 hit@10   0.1084
+31141.4s 279 ndcg@5   0.0744
+31141.4s 280 ndcg@10  0.0809
+31141.4s 281 Saved: /kaggle/working/export/pack_Instruments_letter_tau0.7.zip
+31141.4s 282 
+31141.4s 283 RUN ALL finished: [('plain_tau1.0', 'complete'), ('letter_tau1.0', 'complete'), ('letter_tau0.7', 'complete')]
+31141.4s 284 Total time: 8.65 h
+31141.6s 285 | dataset | experiment | tokenizer | tau | epochs | R@1 | R@5 | R@10 | N@5 | N@10 | status |
+31141.6s 286 |---|---|---|---|---|---|---|---|---|---|---|
+31141.6s 287 | Instruments | plain_tau1.0 | plain | 1.0 | 91.0 | 0.0606 | 0.0880 | 0.1069 | 0.0744 | 0.0805 | complete |
+31141.6s 288 | Instruments | letter_tau1.0 | letter | 1.0 | 95.0 | 0.0614 | 0.0869 | 0.1091 | 0.0744 | 0.0815 | complete |
+31141.6s 289 | Instruments | letter_tau0.7 | letter | 0.7 | 95.0 | 0.0607 | 0.0880 | 0.1084 | 0.0744 | 0.0809 | complete |
+31141.7s 290 Everything for the report: /kaggle/working/export/ALL_RESULTS_Instruments.zip
+31146.6s 291 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+31146.6s 292 cells[i][c] = re.sub('\\\\\|', '|', cell)
+31146.8s 293 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+31146.8s 294 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+31147.5s 295 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+31147.7s 296 [NbConvertApp] Writing 175934 bytes to __notebook__.ipynb
+31150.3s 297 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+31151.0s 298 [NbConvertApp] Writing 587186 bytes to __results__.html

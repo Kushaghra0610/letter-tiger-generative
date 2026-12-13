@@ -1,0 +1,254 @@
+7.5s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.5s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.5s 3 0.00s - to python to disable frozen modules.
+7.5s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.0s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.0s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.0s 7 0.00s - to python to disable frozen modules.
+8.0s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.3s 9 GPUs: 2
+13.4s 10 bitsandbytes install: ok
+22.4s 11 transformers 5.20.2
+24.6s 12 Beauty: 22363 users, 12101 items  (from /kaggle/input/datasets/kushaghrasharma/letter-kush/LETTER_Kush/data/Beauty)
+24.8s 13 Instruments: 24772 users, 9922 items  (from /kaggle/input/datasets/kushaghrasharma/letter-kush/LETTER_Kush/data/Instruments)
+24.8s 14 Setup finished.
+174.5s 15 SASRec on Beauty: 32 epochs, best valid H@10 0.0998
+180.4s 16 Beauty: 2000 test users sampled, candidates built in 155s
+308.9s 17 SASRec on Instruments: 32 epochs, best valid H@10 0.1251
+314.2s 18 Instruments: 2000 test users sampled, candidates built in 134s
+314.2s 19 Example prompt (recency):
+314.2s 20 
+314.2s 21 I've purchased the following products in the past, in order:
+314.2s 22 1. L'Oreal Paris EverStrong Sulfate-Free Fortify System Reconstruct Conditioner, 8.5 Fluid Ounce
+314.2s 23 2. LOreal EverPure Volume Shampoo
+314.2s 24 3. L'Oreal Paris EverPure Sulfate-Free Color Care System Volume Conditioner, 8.5 Fluid Ounce
+314.2s 25 4. L'Oreal Paris EverStrong Sulfate-Free Fortify System Hydrate Shampoo, 8.5 Fluid Ounce
+314.2s 26 
+314.2s 27 Note that my most recently purchased product is: L'Oreal Paris EverStrong Sulfate-Free Fortify System Hydrate Shampoo, 8.5 Fluid Ounce
+314.2s 28 
+314.2s 29 Now there are 20 candidate products that I can consider to purchase next:
+314.2s 30 [1] Aveeno Positively Radiant Skin Brightening Daily Scrub, 5 Ounce
+314.2s 31 [2] Cetaphil Gentle Cleansing Bar, 4.5-Ounce Bar (Pack of 6)
+314.2s 32 [3] Olay Exfoliating Renewal Cleanser 6 Fl Oz
+314.2s 33 [4] Nature's Gate Glow Lotion Light, 16-Ounce Bottle
+314.2s 34 [5] Fekkai Glossing Cream Hair Products 2 Oz
+314.2s 35 [6] Neutrogena Rapid Wrinkle Repair Eye, 0.5 Ounce
+314.2s 36 [7] Neutrogena Ultra Sheer Sunscreen SPF 45 Twin Pack 6.0 Ounce
+314.2s 37 [8] Nivea Body Daily Lotion for Dry Skin, Smooth Sensation, 8.4 Fluid Ounce Bottle (Pack of ...
+314.2s 38 [9] Tri Aerogel (10.5 oz)
+314.2s 39 [10] CeraVe Moisturizing Lotion, 12-Ounce Bottle
+314.2s 40 [11] Olay Pro-X Replacement Brush Heads 2 Count
+314.2s 41 [12] L'Oreal Paris EverCreme Sulfate-Free Moisture System Cleansing Conditioner, 8.3 Fluid Ounce
+314.2s 42 [13] It's a 10 Miracle Shampoo Plus Keratin, 10 Ounce
+314.2s 43 [14] EcoTools Retractable Kabuki
+314.2s 44 [15] Olay Pro-X Advanced Cleansing System 0.68 Fl Oz, 1-Count
+314.2s 45 [16] St. ives body lotion, naturally soothing oatmeal & shea butter, 21oz
+314.2s 46 [17] Got2b Fat-tastic Thickening Plumping Mousse, 8.5-Ounce
+314.2s 47 [18] Dr. Bronner's Magic Soaps Pure-Castile Soap, 18-in-1 Hemp Unscented Baby Mild, 32-Ounce Bottles (Pack of ...
+314.2s 48 [19] Proactive Solution Revitalizing Toner 8FL OZ
+314.2s 49 [20] Neutrogena Clear Skin Sunscreen Lotion, SPF 55, 3 Ounce
+314.2s 50 
+314.2s 51 Please rank these 20 candidate products by how likely I am to purchase them next, from most likely to least likely. Answer ONLY with the candidate numbers in ranked order, separated by commas (for example: 4, 12, 1, ...). Use each of the 20 numbers exactly once.
+314.2s 52 
+314.2s 53 ######## Instruments_Qwen2.5-3B  (655 min left) ########
+314.7s 54 12000 LLM calls for 2000 users (6 per user), 2 GPU worker(s)
+314.8s 55 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+314.8s 56 
+314.8s 57 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+348.1s 58 model downloaded in 33s
+413.2s 59 [   1.1 min] 64/12000 calls done
+1013.2s 60 [  11.1 min] 1728/12000 calls done
+1613.2s 61 [  21.1 min] 3392/12000 calls done
+2213.2s 62 [  31.1 min] 5056/12000 calls done
+2813.2s 63 [  41.1 min] 6704/12000 calls done
+3413.2s 64 [  51.1 min] 8352/12000 calls done
+4013.2s 65 [  61.1 min] 10000/12000 calls done
+4613.2s 66 [  71.1 min] 11600/12000 calls done
+4833.7s 67 evaluated 2000/2000 users in 75 min
+4833.7s 68 easy|LLM recency             H@1 0.0715  H@5 0.3100  N@10 0.2665  valid 0.278
+4833.7s 69 easy|Popularity              H@1 0.2940  H@5 0.6020  N@10 0.5063
+4833.7s 70 easy|Random (shown order)    H@1 0.0455  H@5 0.2510  N@10 0.2232
+4833.7s 71 easy|SASRec                  H@1 0.4075  H@5 0.7375  N@10 0.6256
+4833.7s 72 hard|LLM basic               H@1 0.0480  H@5 0.2425  N@10 0.2252  valid 0.264
+4833.7s 73 hard|LLM bootstrap           H@1 0.0535  H@5 0.2370  N@10 0.2219  valid 0.373
+4833.7s 74 hard|LLM icl                 H@1 0.0555  H@5 0.2515  N@10 0.2270  valid 0.324
+4833.7s 75 hard|LLM recency             H@1 0.0490  H@5 0.2480  N@10 0.2199  valid 0.363
+4833.7s 76 hard|Popularity              H@1 0.0545  H@5 0.1365  N@10 0.1287
+4833.7s 77 hard|Random (shown order)    H@1 0.0455  H@5 0.2510  N@10 0.2232
+4833.7s 78 hard|SASRec                  H@1 0.0570  H@5 0.0855  N@10 0.0782
+4833.7s 79 
+4833.7s 80 ######## Beauty_Qwen2.5-3B  (580 min left) ########
+4834.3s 81 12000 LLM calls for 2000 users (6 per user), 2 GPU worker(s)
+4834.5s 82 model downloaded in 0s
+4899.5s 83 [   1.1 min] 64/12000 calls done
+5499.5s 84 [  11.1 min] 1744/12000 calls done
+6099.6s 85 [  21.1 min] 3408/12000 calls done
+6699.6s 86 [  31.1 min] 5072/12000 calls done
+7299.7s 87 [  41.1 min] 6720/12000 calls done
+7899.6s 88 [  51.1 min] 8368/12000 calls done
+8499.6s 89 [  61.1 min] 10016/12000 calls done
+9099.6s 90 [  71.1 min] 11648/12000 calls done
+9300.1s 91 evaluated 2000/2000 users in 74 min
+9300.1s 92 easy|LLM recency             H@1 0.0800  H@5 0.2850  N@10 0.2562  valid 0.177
+9300.1s 93 easy|Popularity              H@1 0.1520  H@5 0.4710  N@10 0.3752
+9300.1s 94 easy|Random (shown order)    H@1 0.0445  H@5 0.2615  N@10 0.2288
+9300.1s 95 easy|SASRec                  H@1 0.3390  H@5 0.6235  N@10 0.5423
+9300.1s 96 hard|LLM basic               H@1 0.0540  H@5 0.2450  N@10 0.2181  valid 0.143
+9300.1s 97 hard|LLM bootstrap           H@1 0.0465  H@5 0.2335  N@10 0.2220  valid 0.225
+9300.1s 98 hard|LLM icl                 H@1 0.0555  H@5 0.2370  N@10 0.2184  valid 0.182
+9300.1s 99 hard|LLM recency             H@1 0.0580  H@5 0.2545  N@10 0.2258  valid 0.227
+9300.1s 100 hard|Popularity              H@1 0.0345  H@5 0.1390  N@10 0.1322
+9300.1s 101 hard|Random (shown order)    H@1 0.0445  H@5 0.2615  N@10 0.2288
+9300.1s 102 hard|SASRec                  H@1 0.0260  H@5 0.0540  N@10 0.0464
+9300.1s 103 
+9300.1s 104 ######## Instruments_Qwen2.5-7B  (505 min left) ########
+9300.2s 105 4000 LLM calls for 1000 users (4 per user), 2 GPU worker(s)
+9376.1s 106 model downloaded in 76s
+9441.2s 107 [   1.1 min] 0/4000 calls done
+10041.2s 108 [  11.1 min] 656/4000 calls done
+10641.2s 109 [  21.1 min] 1312/4000 calls done
+11241.2s 110 [  31.1 min] 1960/4000 calls done
+11841.2s 111 [  41.1 min] 2640/4000 calls done
+12441.2s 112 [  51.1 min] 3312/4000 calls done
+13041.2s 113 [  61.1 min] 3952/4000 calls done
+13141.4s 114 evaluated 1000/1000 users in 63 min
+13141.4s 115 hard|LLM basic               H@1 0.0360  H@5 0.2060  N@10 0.1868  valid 0.865
+13141.4s 116 hard|LLM bootstrap           H@1 0.0580  H@5 0.2150  N@10 0.1922  valid 0.852
+13141.4s 117 hard|LLM recency             H@1 0.0480  H@5 0.2330  N@10 0.2008  valid 0.854
+13141.4s 118 hard|Popularity              H@1 0.0530  H@5 0.1310  N@10 0.1247
+13141.4s 119 hard|Random (shown order)    H@1 0.0470  H@5 0.2510  N@10 0.2287
+13141.4s 120 hard|SASRec                  H@1 0.0620  H@5 0.0820  N@10 0.0809
+13141.4s 121 
+13141.4s 122 ######## Instruments_Qwen2.5-1.5B  (441 min left) ########
+13141.6s 123 4000 LLM calls for 1000 users (4 per user), 2 GPU worker(s)
+13161.3s 124 model downloaded in 20s
+13226.4s 125 [   1.1 min] 128/4000 calls done
+13826.4s 126 [  11.1 min] 3008/4000 calls done
+14066.6s 127 evaluated 1000/1000 users in 15 min
+14066.6s 128 hard|LLM basic               H@1 0.0570  H@5 0.2700  N@10 0.2400  valid 0.384
+14066.6s 129 hard|LLM bootstrap           H@1 0.0530  H@5 0.2290  N@10 0.2131  valid 0.160
+14066.6s 130 hard|LLM recency             H@1 0.0520  H@5 0.2580  N@10 0.2303  valid 0.149
+14066.6s 131 hard|Popularity              H@1 0.0530  H@5 0.1310  N@10 0.1247
+14066.6s 132 hard|Random (shown order)    H@1 0.0470  H@5 0.2510  N@10 0.2287
+14066.6s 133 hard|SASRec                  H@1 0.0620  H@5 0.0820  N@10 0.0809
+14066.6s 134 
+14066.6s 135 All stages done. Total time 3.90 h
+14066.8s 136 
+14066.8s 137 ### Table 1 – Instruments: ranking 20 candidates (truth + SASRec top-19), Qwen2.5-3B-Instruct, 2000 test users
+14066.8s 138 
+14066.8s 139 | method | H@1 | H@5 | H@10 | N@5 | N@10 | fully valid output |
+14066.8s 140 |---|---|---|---|---|---|---|
+14066.8s 141 | Random (shown order) | 0.0455 | 0.2510 | 0.4950 | 0.1454 | 0.2232 | – |
+14066.8s 142 | Popularity | 0.0545 | 0.1365 | 0.2415 | 0.0950 | 0.1287 | – |
+14066.8s 143 | SASRec | 0.0570 | 0.0855 | 0.1065 | 0.0713 | 0.0782 | – |
+14066.8s 144 | LLM – basic prompt | 0.0480 | 0.2425 | 0.4955 | 0.1443 | 0.2252 | 26.4% |
+14066.8s 145 | LLM – recency-focused | 0.0490 | 0.2480 | 0.4785 | 0.1466 | 0.2199 | 36.3% |
+14066.8s 146 | LLM – in-context example | 0.0555 | 0.2515 | 0.4865 | 0.1520 | 0.2270 | 32.4% |
+14066.8s 147 | LLM – bootstrapping (3 orders) | 0.0535 | 0.2370 | 0.4855 | 0.1428 | 0.2219 | 37.3% |
+14066.8s 148 
+14066.8s 149 ### Table 1 – Beauty: ranking 20 candidates (truth + SASRec top-19), Qwen2.5-3B-Instruct, 2000 test users
+14066.8s 150 
+14066.8s 151 | method | H@1 | H@5 | H@10 | N@5 | N@10 | fully valid output |
+14066.8s 152 |---|---|---|---|---|---|---|
+14066.8s 153 | Random (shown order) | 0.0445 | 0.2615 | 0.5155 | 0.1478 | 0.2288 | – |
+14066.8s 154 | Popularity | 0.0345 | 0.1390 | 0.2890 | 0.0844 | 0.1322 | – |
+14066.8s 155 | SASRec | 0.0260 | 0.0540 | 0.0745 | 0.0397 | 0.0464 | – |
+14066.8s 156 | LLM – basic prompt | 0.0540 | 0.2450 | 0.4650 | 0.1482 | 0.2181 | 14.3% |
+14066.8s 157 | LLM – recency-focused | 0.0580 | 0.2545 | 0.4840 | 0.1530 | 0.2258 | 22.7% |
+14066.8s 158 | LLM – in-context example | 0.0555 | 0.2370 | 0.4735 | 0.1436 | 0.2184 | 18.2% |
+14066.8s 159 | LLM – bootstrapping (3 orders) | 0.0465 | 0.2335 | 0.4960 | 0.1386 | 0.2220 | 22.4% |
+14066.8s 160 
+14066.8s 161 ### Table 2 – Easy candidates (truth + 19 random items) vs hard candidates (truth + SASRec top-19)
+14066.8s 162 
+14066.8s 163 | dataset | method | N@10 easy | N@10 hard | H@1 easy | H@1 hard |
+14066.8s 164 |---|---|---|---|---|---|
+14066.8s 165 | Instruments | Random (shown order) | 0.2232 | 0.2232 | 0.0455 | 0.0455 |
+14066.8s 166 | Instruments | Popularity | 0.5063 | 0.1287 | 0.2940 | 0.0545 |
+14066.8s 167 | Instruments | SASRec | 0.6256 | 0.0782 | 0.4075 | 0.0570 |
+14066.8s 168 | Instruments | LLM – recency-focused | 0.2665 | 0.2199 | 0.0715 | 0.0490 |
+14066.8s 169 | Beauty | Random (shown order) | 0.2288 | 0.2288 | 0.0445 | 0.0445 |
+14066.8s 170 | Beauty | Popularity | 0.3752 | 0.1322 | 0.1520 | 0.0345 |
+14066.8s 171 | Beauty | SASRec | 0.5423 | 0.0464 | 0.3390 | 0.0260 |
+14066.8s 172 | Beauty | LLM – recency-focused | 0.2562 | 0.2258 | 0.0800 | 0.0580 |
+14066.8s 173 
+14066.8s 174 ### Table 3 – Model size (Instruments, same 1000 users for every model)
+14066.8s 175 
+14066.8s 176 | model | prompt | H@1 | H@5 | N@10 | fully valid output | sec per LLM call |
+14066.8s 177 |---|---|---|---|---|---|---|
+14066.8s 178 | Qwen2.5-1.5B-Instruct | basic | 0.0570 | 0.2700 | 0.2400 | 38.4% | 0.42 |
+14066.8s 179 | Qwen2.5-1.5B-Instruct | recency | 0.0520 | 0.2580 | 0.2303 | 14.9% | 0.42 |
+14066.8s 180 | Qwen2.5-1.5B-Instruct | bootstrap | 0.0530 | 0.2290 | 0.2131 | 16.0% | 0.42 |
+14066.8s 181 | Qwen2.5-3B-Instruct | basic | 0.0560 | 0.2440 | 0.2264 | 26.4% | 0.73 |
+14066.8s 182 | Qwen2.5-3B-Instruct | recency | 0.0520 | 0.2330 | 0.2155 | 36.3% | 0.73 |
+14066.8s 183 | Qwen2.5-3B-Instruct | bootstrap | 0.0490 | 0.2350 | 0.2186 | 37.3% | 0.73 |
+14066.8s 184 | Qwen2.5-7B-Instruct (4-bit) | basic | 0.0360 | 0.2060 | 0.1868 | 86.5% | 1.81 |
+14066.8s 185 | Qwen2.5-7B-Instruct (4-bit) | recency | 0.0480 | 0.2330 | 0.2008 | 85.4% | 1.81 |
+14066.8s 186 | Qwen2.5-7B-Instruct (4-bit) | bootstrap | 0.0580 | 0.2150 | 0.1922 | 85.2% | 1.81 |
+14066.8s 187 | SASRec (reference) | – | 0.0620 | 0.0820 | 0.0809 | – | – |
+14066.8s 188 
+14066.8s 189 ### Table 4 – Position bias (Instruments, Qwen2.5-3B-Instruct): H@5 by where the true item was shown in the candidate list
+14066.8s 190 
+14066.8s 191 | method | shown at 1–5 | 6–10 | 11–15 | 16–20 |
+14066.8s 192 |---|---|---|---|---|
+14066.8s 193 | LLM – basic prompt | 0.2311 | 0.1475 | 0.2017 | 0.3732 |
+14066.8s 194 | LLM – recency-focused | 0.2251 | 0.1414 | 0.1845 | 0.4191 |
+14066.8s 195 | LLM – bootstrapping (3 orders) | 0.2470 | 0.1947 | 0.2232 | 0.2776 |
+14066.8s 196 | SASRec | 0.1016 | 0.0738 | 0.0837 | 0.0827 |
+14066.8s 197 
+14066.8s 198 ### Table 4 – Position bias (Beauty, Qwen2.5-3B-Instruct): H@5 by where the true item was shown in the candidate list
+14066.8s 199 
+14066.8s 200 | method | shown at 1–5 | 6–10 | 11–15 | 16–20 |
+14066.8s 201 |---|---|---|---|---|
+14066.8s 202 | LLM – basic prompt | 0.1912 | 0.1516 | 0.2234 | 0.4204 |
+14066.8s 203 | LLM – recency-focused | 0.1912 | 0.1437 | 0.2735 | 0.4184 |
+14066.8s 204 | LLM – bootstrapping (3 orders) | 0.2141 | 0.1732 | 0.2610 | 0.2898 |
+14066.8s 205 | SASRec | 0.0746 | 0.0453 | 0.0438 | 0.0510 |
+14066.8s 206 
+14066.8s 207 ### Table 5 – Popularity bias and output validity (hard candidates)
+14066.8s 208 
+14066.8s 209 | stage | method | popularity percentile of top-1 item | fully valid | out-of-range number | incomplete list |
+14066.8s 210 |---|---|---|---|---|---|
+14066.8s 211 | Instruments_Qwen2.5-3B | (true next item) | 72.3 | | | |
+14066.8s 212 | Instruments_Qwen2.5-3B | SASRec | 89.5 | – | – | – |
+14066.8s 213 | Instruments_Qwen2.5-3B | Popularity | 99.6 | – | – | – |
+14066.8s 214 | Instruments_Qwen2.5-3B | LLM – basic prompt | 87.9 | 26.4% | 1.9% | 12.7% |
+14066.8s 215 | Instruments_Qwen2.5-3B | LLM – recency-focused | 88.2 | 36.3% | 1.8% | 12.9% |
+14066.8s 216 | Instruments_Qwen2.5-3B | LLM – bootstrapping (3 orders) | 88.4 | 37.3% | 1.6% | 12.0% |
+14066.8s 217 | Beauty_Qwen2.5-3B | (true next item) | 62.1 | | | |
+14066.8s 218 | Beauty_Qwen2.5-3B | SASRec | 76.7 | – | – | – |
+14066.8s 219 | Beauty_Qwen2.5-3B | Popularity | 98.6 | – | – | – |
+14066.8s 220 | Beauty_Qwen2.5-3B | LLM – basic prompt | 78.6 | 14.3% | 3.7% | 23.7% |
+14066.8s 221 | Beauty_Qwen2.5-3B | LLM – recency-focused | 78.2 | 22.7% | 3.4% | 20.8% |
+14066.8s 222 | Beauty_Qwen2.5-3B | LLM – bootstrapping (3 orders) | 79.5 | 22.4% | 3.8% | 20.8% |
+14066.8s 223 | Instruments_Qwen2.5-7B | (true next item) | 72.6 | | | |
+14066.8s 224 | Instruments_Qwen2.5-7B | SASRec | 88.9 | – | – | – |
+14066.8s 225 | Instruments_Qwen2.5-7B | Popularity | 99.6 | – | – | – |
+14066.8s 226 | Instruments_Qwen2.5-7B | LLM – basic prompt | 90.7 | 86.5% | 0.4% | 3.8% |
+14066.8s 227 | Instruments_Qwen2.5-7B | LLM – recency-focused | 89.2 | 85.4% | 0.8% | 5.8% |
+14066.8s 228 | Instruments_Qwen2.5-7B | LLM – bootstrapping (3 orders) | 89.8 | 85.2% | 0.4% | 5.6% |
+14066.8s 229 | Instruments_Qwen2.5-1.5B | (true next item) | 72.6 | | | |
+14066.8s 230 | Instruments_Qwen2.5-1.5B | SASRec | 88.9 | – | – | – |
+14066.8s 231 | Instruments_Qwen2.5-1.5B | Popularity | 99.6 | – | – | – |
+14066.8s 232 | Instruments_Qwen2.5-1.5B | LLM – basic prompt | 87.7 | 38.4% | 0.0% | 57.7% |
+14066.8s 233 | Instruments_Qwen2.5-1.5B | LLM – recency-focused | 88.2 | 14.9% | 0.1% | 81.8% |
+14066.8s 234 | Instruments_Qwen2.5-1.5B | LLM – bootstrapping (3 orders) | 88.1 | 16.0% | 0.1% | 79.9% |
+14066.8s 235 
+14066.8s 236 ### Table 6 – Run summary
+14066.8s 237 
+14066.8s 238 | stage | users evaluated | LLM calls per user | sec per LLM call (batched, 1 T4) | wall time (min) | stopped by time limit |
+14066.8s 239 |---|---|---|---|---|---|
+14066.8s 240 | Instruments_Qwen2.5-3B | 2000/2000 | 6 | 0.73 | 75 | False |
+14066.8s 241 | Beauty_Qwen2.5-3B | 2000/2000 | 6 | 0.73 | 74 | False |
+14066.8s 242 | Instruments_Qwen2.5-7B | 1000/1000 | 4 | 1.81 | 63 | False |
+14066.8s 243 | Instruments_Qwen2.5-1.5B | 1000/1000 | 4 | 0.42 | 15 | False |
+14067.0s 244 
+14067.0s 245 Saved: /kaggle/working/export/PROMPT_RESULTS.zip (0.8 MB)
+14067.0s 246 Total time: 3.90 h
+14070.8s 247 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+14070.8s 248 cells[i][c] = re.sub('\\\\\|', '|', cell)
+14071.0s 249 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+14071.0s 250 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+14071.8s 251 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+14071.9s 252 [NbConvertApp] Writing 201188 bytes to __notebook__.ipynb
+14074.3s 253 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+14075.1s 254 [NbConvertApp] Writing 590658 bytes to __results__.html

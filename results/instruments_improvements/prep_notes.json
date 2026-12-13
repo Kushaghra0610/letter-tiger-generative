@@ -1,0 +1,11 @@
+{
+  "dataset": "Instruments",
+  "smoke_test": false,
+  "alpha": 0.02,
+  "beta": 0.0001,
+  "tokenizer_epochs": 3000,
+  "k_means_replacement_used": false,
+  "item_embedding_model": "sentence-transformers/all-mpnet-base-v2",
+  "seed": 42,
+  "n_gpu": 2
+}

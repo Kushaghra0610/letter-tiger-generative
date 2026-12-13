@@ -1,0 +1,113 @@
+{
+  "llm": {
+    "items": 9922,
+    "code_length": 4,
+    "unique_identifiers": 9900,
+    "collision_rate": 0.0022172949002217295,
+    "levels": [
+      {
+        "level": 1,
+        "codes_used": 149,
+        "of": 256,
+        "normalized_entropy": 0.8411,
+        "max_share": 0.0203
+      },
+      {
+        "level": 2,
+        "codes_used": 256,
+        "of": 256,
+        "normalized_entropy": 0.9947,
+        "max_share": 0.0081
+      },
+      {
+        "level": 3,
+        "codes_used": 256,
+        "of": 256,
+        "normalized_entropy": 0.9923,
+        "max_share": 0.0095
+      },
+      {
+        "level": 4,
+        "codes_used": 256,
+        "of": 256,
+        "normalized_entropy": 0.9908,
+        "max_share": 0.0154
+      }
+    ],
+    "code_overlap_with_nearest_cf_neighbour": 0.0628
+  },
+  "alpha01": {
+    "items": 9922,
+    "code_length": 4,
+    "unique_identifiers": 9906,
+    "collision_rate": 0.001612578109252167,
+    "levels": [
+      {
+        "level": 1,
+        "codes_used": 156,
+        "of": 256,
+        "normalized_entropy": 0.846,
+        "max_share": 0.029
+      },
+      {
+        "level": 2,
+        "codes_used": 256,
+        "of": 256,
+        "normalized_entropy": 0.9938,
+        "max_share": 0.009
+      },
+      {
+        "level": 3,
+        "codes_used": 256,
+        "of": 256,
+        "normalized_entropy": 0.9937,
+        "max_share": 0.0084
+      },
+      {
+        "level": 4,
+        "codes_used": 256,
+        "of": 256,
+        "normalized_entropy": 0.9934,
+        "max_share": 0.0079
+      }
+    ],
+    "code_overlap_with_nearest_cf_neighbour": 0.1117
+  },
+  "beta1e3": {
+    "items": 9922,
+    "code_length": 4,
+    "unique_identifiers": 9906,
+    "collision_rate": 0.001612578109252167,
+    "levels": [
+      {
+        "level": 1,
+        "codes_used": 182,
+        "of": 256,
+        "normalized_entropy": 0.8976,
+        "max_share": 0.0204
+      },
+      {
+        "level": 2,
+        "codes_used": 256,
+        "of": 256,
+        "normalized_entropy": 0.9948,
+        "max_share": 0.0076
+      },
+      {
+        "level": 3,
+        "codes_used": 256,
+        "of": 256,
+        "normalized_entropy": 0.9924,
+        "max_share": 0.0096
+      },
+      {
+        "level": 4,
+        "codes_used": 256,
+        "of": 256,
+        "normalized_entropy": 0.9931,
+        "max_share": 0.0119
+      }
+    ],
+    "code_overlap_with_nearest_cf_neighbour": 0.0537
+  }
+}

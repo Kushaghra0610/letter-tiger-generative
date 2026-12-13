@@ -1,0 +1,21 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+# Model checkpoints and large artefacts (never commit these)
+*.pt
+*.pth
+*.safetensors
+checkpoint-*/
+*.zip
+# LaTeX build files
+*.aux
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.vrb
+# Presentation files
+presentation/
